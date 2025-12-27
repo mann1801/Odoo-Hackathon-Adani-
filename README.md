@@ -21,3 +21,10 @@ This is a holo structure for a full-stack application.
 1.  Navigate to `client` directory: `cd client`
 2.  Install dependencies: `npm install`
 3.  Start development server: `npm run dev`
+
+## Team Details
+
+*   **Team Leader**: Soni Mann Samirkumar
+*   Shruti Patel
+*   Kisha Prajapati Mehulbhai
+*   Pratham Manojkumar Mevada
